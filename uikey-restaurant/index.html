@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Uikey - Modern Gastronomy & Fine Dining Restaurant</title>
+  <meta name="description" content="Experience molecular gastronomy and premium dining at Uikey. Book a table, explore our luxury menus, and discover handcrafted signatures in a stunning ambiance.">
+  <meta name="keywords" content="Uikey, fine dining, restaurant, molecular gastronomy, reservation, luxury food, cocktail bar">
+  
+  <!-- Structured Schema.org Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Uikey",
+    "image": "assets/hero_dish.png",
+    "priceRange": "$$$$",
+    "servesCuisine": "Modern Gastronomy / Fine Dining",
+    "acceptsReservations": "true",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "747 Gastronomy Boulevard",
+      "addressLocality": "Culinary Heights",
+      "addressRegion": "CA",
+      "postalCode": "90210",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Custom Custom Cursor for Premium Feel -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-glow" id="custom-cursor-glow"></div>
+
+  <!-- Ambient Background Particle Grid -->
+  <div class="ambient-bg">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header class="header" id="main-header">
+    <div class="container header-container">
+      <a href="#" class="logo" id="header-logo">
+        UIKEY
+        <span>GASTRONOMY</span>
+      </a>
+      
+      <nav class="nav" id="main-nav">
+        <ul>
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#specials" class="nav-link">Specials</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#booking" class="nav-link">Reservations</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#booking" class="btn btn-gold btn-sm" id="nav-book-btn">Book Table</a>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg">
+      <img src="assets/hero_dish.png" alt="Exquisite Wagyu Presentation" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-subtitle">A Symphony of Flavor & Art</span>
+        <h1 class="hero-title">Elevated Gastronomy Beyond Imagination</h1>
+        <p class="hero-text">At Uikey, we redefine culinary boundaries. Every dish is a curated masterpiece of texture, aroma, and molecular art, designed to excite your senses.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-gold-outline btn-lg" id="hero-menu-btn">Explore Menu</a>
+          <a href="#booking" class="btn btn-gold btn-lg" id="hero-book-btn">Reserve Table</a>
+        </div>
+      </div>
+      
+      <!-- Interactive Floating Card -->
+      <div class="hero-floating-card">
+        <div class="glass-card">
+          <div class="card-glow"></div>
+          <div class="card-inner">
+            <span class="badge">Tonight's Highlight</span>
+            <h3>Smoked A5 Wagyu Tenderloin</h3>
+            <p>Infused with white truffle oil, rosemary smoke dome, edible 24k gold leaf.</p>
+            <div class="card-footer">
+              <span class="price">$145</span>
+              <a href="#booking" class="btn btn-text-gold">Taste It <i data-lucide="arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="story-section" id="story">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Our Philosophy</span>
+        <h2 class="section-title">Crafting Multi-Sensory Masterpieces</h2>
+        <div class="title-divider"></div>
+      </div>
+      
+      <div class="grid grid-2 story-grid">
+        <div class="story-media animate-on-scroll scroll-reveal-left">
+          <div class="media-container">
+            <img src="assets/starter_dish.png" alt="Culinary Plating" class="story-img">
+            <div class="story-badge">
+              <span class="number">3</span>
+              <span class="text">Michelin Star Philosophy</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="story-content animate-on-scroll scroll-reveal-right">
+          <h3 class="story-highlight">"Food is not just sustenance; it is a canvas of memories and emotions."</h3>
+          <p class="story-desc">Founded with a vision to merge traditional cooking roots with molecular culinary physics, Uikey creates food that tells stories. Our chefs curate unique ingredient combinations sourced from sustainable micro-farms globally.</p>
+          
+          <div class="story-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i data-lucide="droplets"></i></div>
+              <div class="feature-info">
+                <h4>Molecular Precision</h4>
+                <p>Perfect temperature controls and vacuum infusing.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i data-lucide="leaf"></i></div>
+              <div class="feature-info">
+                <h4>Sourced with Honor</h4>
+                <p>100% organic, fair-trade, seasonal rare ingredients.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#menu" class="btn btn-gold" id="story-explore-btn">Discover the Art</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Taste the Extraordinary</span>
+        <h2 class="section-title">The Seasonal Gastronomy Menu</h2>
+        <div class="title-divider"></div>
+      </div>
+      
+      <!-- Interactive Category Buttons -->
+      <div class="menu-categories" id="menu-categories-container">
+        <button class="cat-btn active" data-category="all" id="cat-btn-all">All Collections</button>
+        <button class="cat-btn" data-category="starters" id="cat-btn-starters">Starters</button>
+        <button class="cat-btn" data-category="mains" id="cat-btn-mains">Mains</button>
+        <button class="cat-btn" data-category="desserts" id="cat-btn-desserts">Desserts</button>
+        <button class="cat-btn" data-category="mixology" id="cat-btn-mixology">Mixology</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="grid grid-3 menu-grid" id="menu-grid">
+        
+        <!-- Starter 1 -->
+        <div class="menu-item glass-card" data-category="starters">
+          <div class="card-inner">
+            <div class="menu-img-wrapper">
+              <img src="assets/starter_dish.png" alt="Ahi Tuna Tartare">
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Citrus Tuna Tartare</h3>
+                <span class="price">$38</span>
+              </div>
+              <p class="menu-ingredients">Yellowfin tuna, avocado mousse, citrus foam, edible pansy petals.</p>
+              <div class="menu-tags">
+                <span class="tag">Gluten Free</span>
+                <span class="tag">Signature</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main 1 -->
+        <div class="menu-item glass-card" data-category="mains">
+          <div class="card-inner">
+            <div class="menu-img-wrapper">
+              <img src="assets/hero_dish.png" alt="Wagyu Ribeye">
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Pan-Seared Wagyu Ribeye</h3>
+                <span class="price">$120</span>
+              </div>
+              <p class="menu-ingredients">A5 Japanese wagyu, truffle marrow glaze, volcanic salt, sweet pea shoot.</p>
+              <div class="menu-tags">
+                <span class="tag">Chef's Choice</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dessert 1 -->
+        <div class="menu-item glass-card" data-category="desserts">
+          <div class="card-inner">
+            <div class="menu-img-wrapper">
+              <img src="assets/dessert_dish.png" alt="Deconstructed Chocolate Sphere">
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Gold Sphere Decadence</h3>
+                <span class="price">$28</span>
+              </div>
+              <p class="menu-ingredients">Smoked chocolate shell, raspberry coulis, nitrogen pistachio soil, vanilla spray.</p>
+              <div class="menu-tags">
+                <span class="tag">Molecular</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mixology 1 -->
+        <div class="menu-item glass-card" data-category="mixology">
+          <div class="card-inner">
+            <div class="menu-img-wrapper">
+              <img src="assets/cocktail.png" alt="Smoked Rosemary Old Fashioned">
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Aero-Smoked Elixir</h3>
+                <span class="price">$26</span>
+              </div>
+              <p class="menu-ingredients">Aged rye, burnt orange peel, molecular rosemary smoke bubble, house bitters.</p>
+              <div class="menu-tags">
+                <span class="tag">House Classic</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Starter 2 (Fallback asset used beautifully) -->
+        <div class="menu-item glass-card" data-category="starters">
+          <div class="card-inner">
+            <div class="menu-img-wrapper">
+              <img src="assets/starter_dish.png" alt="Heirloom Tomato Carpaccio">
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Tomato Caviar Pearls</h3>
+                <span class="price">$32</span>
+              </div>
+              <p class="menu-ingredients">Heirloom tomatoes, basil-infused olive oil pearls, aged balsamic dust, goat cheese foam.</p>
+              <div class="menu-tags">
+                <span class="tag">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mixology 2 (Fallback asset used beautifully) -->
+        <div class="menu-item glass-card" data-category="mixology">
+          <div class="card-inner">
+            <div class="menu-img-wrapper">
+              <img src="assets/cocktail.png" alt="Violet Orchid Fizz">
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Violet Orchid Fizz</h3>
+                <span class="price">$24</span>
+              </div>
+              <p class="menu-ingredients">Gin, butterfly pea extract, lavender mist, lemon pearls, tonic hydration.</p>
+              <div class="menu-tags">
+                <span class="tag">Floral</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Specials Carousel Section -->
+  <section class="specials-section" id="specials">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Exclusives</span>
+        <h2 class="section-title">The Chef's Masterpieces</h2>
+        <div class="title-divider"></div>
+      </div>
+      
+      <!-- Custom Animated Carousel -->
+      <div class="carousel-container" id="specials-carousel">
+        <div class="carousel-track">
+          
+          <!-- Slide 1 -->
+          <div class="carousel-slide active" data-slide="0">
+            <div class="grid grid-2 slide-layout">
+              <div class="slide-image">
+                <img src="assets/hero_dish.png" alt="Smoked Duck Breast">
+              </div>
+              <div class="slide-details">
+                <span class="slide-meta">Signature Main • Serves 1</span>
+                <h3>Glazed Gold-Flaked Wagyu</h3>
+                <p>Experience the melting tenderness of custom aged wagyu beef strip-loin, layered with modern truffle sphere accents, organic garlic glaze, and edible gold garnish.</p>
+                <div class="slide-footer">
+                  <div class="nutrition">
+                    <span><strong>650</strong> Cal</span>
+                    <span><strong>45g</strong> Protein</span>
+                  </div>
+                  <span class="slide-price">$130</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide" data-slide="1">
+            <div class="grid grid-2 slide-layout">
+              <div class="slide-image">
+                <img src="assets/dessert_dish.png" alt="Signature Desert">
+              </div>
+              <div class="slide-details">
+                <span class="slide-meta">Decadence • Serves 1</span>
+                <h3>Nitrogen-Poured Chocolate Sphere</h3>
+                <p>Crispy dark cocoa shell injected with liquid center caramels, served on cold granite stones with hot wild berry extraction poured tableside to reveal frozen custard within.</p>
+                <div class="slide-footer">
+                  <div class="nutrition">
+                    <span><strong>420</strong> Cal</span>
+                    <span><strong>12g</strong> Protein</span>
+                  </div>
+                  <span class="slide-price">$28</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide" data-slide="2">
+            <div class="grid grid-2 slide-layout">
+              <div class="slide-image">
+                <img src="assets/cocktail.png" alt="Liquid Nitrogen Punch">
+              </div>
+              <div class="slide-details">
+                <span class="slide-meta">Mixology Craft • Serves 1</span>
+                <h3>Smoked Molecular Old Fashioned</h3>
+                <p>Craft bourbon cooled by molecular nitrogen-infused spheres that gradually release vanilla extract and orange essential oils into the drink without dilution.</p>
+                <div class="slide-footer">
+                  <div class="nutrition">
+                    <span><strong>180</strong> Cal</span>
+                    <span><strong>0g</strong> Protein</span>
+                  </div>
+                  <span class="slide-price">$26</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel Navigation Controls -->
+        <div class="carousel-controls">
+          <button class="ctrl-btn prev" id="carousel-prev-btn" aria-label="Previous Slide">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          
+          <div class="carousel-indicators" id="carousel-indicators">
+            <span class="indicator active" data-slide-to="0"></span>
+            <span class="indicator" data-slide-to="1"></span>
+            <span class="indicator" data-slide-to="2"></span>
+          </div>
+
+          <button class="ctrl-btn next" id="carousel-next-btn" aria-label="Next Slide">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Experiences</span>
+        <h2 class="section-title">Voices of Uikey Guestbook</h2>
+        <div class="title-divider"></div>
+      </div>
+
+      <!-- Moving/Rotating Testimonial Grid -->
+      <div class="grid grid-3 reviews-grid">
+        
+        <div class="review-card glass-card scroll-reveal-up" style="--card-delay: 0.1s;">
+          <div class="card-inner">
+            <div class="review-stars">
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+            </div>
+            <p class="review-text">"The nitrogen-poured dessert was pure poetry. The theater of the plating combined with unmatched taste was spectacular."</p>
+            <div class="review-author">
+              <div class="author-avatar"><span class="avatar-letter">A</span></div>
+              <div class="author-info">
+                <h4>Alexandra Thorne</h4>
+                <span>Food Critic, LA Times</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card glass-card scroll-reveal-up" style="--card-delay: 0.3s;">
+          <div class="card-inner">
+            <div class="review-stars">
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+            </div>
+            <p class="review-text">"Every dish feels like a visit to a modern art gallery. The molecular old fashioned bubble is the coolest thing I've ever seen."</p>
+            <div class="review-author">
+              <div class="author-avatar"><span class="avatar-letter">M</span></div>
+              <div class="author-info">
+                <h4>Marcus Sterling</h4>
+                <span>Premium Club Member</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card glass-card scroll-reveal-up" style="--card-delay: 0.5s;">
+          <div class="card-inner">
+            <div class="review-stars">
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+              <i data-lucide="star" class="fill"></i>
+            </div>
+            <p class="review-text">"A masterclass in gastronomy! Uikey successfully pairs incredible aesthetics with taste that actually matches the visuals."</p>
+            <div class="review-author">
+              <div class="author-avatar"><span class="avatar-letter">E</span></div>
+              <div class="author-info">
+                <h4>Evelyn Vane</h4>
+                <span>Lifestyle Blogger</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Booking Reservation Section -->
+  <section class="booking-section" id="booking">
+    <div class="container">
+      <div class="booking-wrapper glass-card">
+        <div class="card-inner">
+          <div class="grid grid-2 booking-grid">
+            
+            <div class="booking-details">
+              <span class="subtitle">Secure Your Experience</span>
+              <h2>Table Reservation</h2>
+              <p>Due to our intimate seating layout and intricate culinary prep, reservations are highly recommended. Walk-ins are accommodated based on daily capacity.</p>
+              
+              <div class="contact-details">
+                <div class="contact-item">
+                  <i data-lucide="phone"></i>
+                  <span>+1 (800) UIKEY-EAT</span>
+                </div>
+                <div class="contact-item">
+                  <i data-lucide="map-pin"></i>
+                  <span>747 Gastronomy Boulevard, CA</span>
+                </div>
+                <div class="contact-item">
+                  <i data-lucide="clock"></i>
+                  <span>Mon - Sun: 5:00 PM - 11:30 PM</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Steps Booking Form -->
+            <div class="booking-form-container">
+              <form id="booking-form" class="booking-form">
+                
+                <div class="form-step active" data-step="1">
+                  <h3>Select Date & Details</h3>
+                  <div class="form-group-row">
+                    <div class="form-group">
+                      <label for="booking-date">Date</label>
+                      <input type="date" id="booking-date" required min="2026-07-14">
+                    </div>
+                    <div class="form-group">
+                      <label for="booking-time">Time</label>
+                      <select id="booking-time" required>
+                        <option value="" disabled selected>Select slot</option>
+                        <option value="17:00">5:00 PM</option>
+                        <option value="18:30">6:30 PM</option>
+                        <option value="20:00">8:00 PM</option>
+                        <option value="21:30">9:30 PM</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="booking-guests">Guests</label>
+                    <div class="guests-selector">
+                      <button type="button" class="guest-btn minus" id="guests-minus">-</button>
+                      <input type="number" id="booking-guests" value="2" min="1" max="10" readonly>
+                      <button type="button" class="guest-btn plus" id="guests-plus">+</button>
+                    </div>
+                  </div>
+
+                  <button type="button" class="btn btn-gold btn-block next-step-btn" id="step-1-next">Continue <i data-lucide="arrow-right"></i></button>
+                </div>
+
+                <div class="form-step" data-step="2">
+                  <h3>Contact Information</h3>
+                  <div class="form-group">
+                    <label for="guest-name">Full Name</label>
+                    <input type="text" id="guest-name" placeholder="John Doe" required>
+                  </div>
+                  
+                  <div class="form-group">
+                    <label for="guest-email">Email Address</label>
+                    <input type="email" id="guest-email" placeholder="john@example.com" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="guest-notes">Special Requests (Allergies, Seating Preference)</label>
+                    <textarea id="guest-notes" rows="2" placeholder="e.g. gluten allergy, window seating..."></textarea>
+                  </div>
+
+                  <div class="form-actions-row">
+                    <button type="button" class="btn btn-gold-outline prev-step-btn" id="step-2-prev"><i data-lucide="arrow-left"></i> Back</button>
+                    <button type="submit" class="btn btn-gold flex-1" id="submit-booking-btn">Confirm Seating</button>
+                  </div>
+                </div>
+
+              </form>
+
+              <!-- Animated Booking Success Overlay -->
+              <div class="booking-success" id="booking-success-message">
+                <div class="success-icon-wrapper">
+                  <div class="success-ring"></div>
+                  <i data-lucide="check" class="success-check"></i>
+                </div>
+                <h3>Reservation Confirmed!</h3>
+                <p>We have held your table at Uikey Gastronomy. A confirmation token and details have been dispatched to your email address.</p>
+                <div class="ticket-stub">
+                  <div class="stub-row">
+                    <span>DATE</span>
+                    <strong id="summary-date">Jul 14, 2026</strong>
+                  </div>
+                  <div class="stub-row">
+                    <span>TIME</span>
+                    <strong id="summary-time">8:00 PM</strong>
+                  </div>
+                  <div class="stub-row">
+                    <span>GUESTS</span>
+                    <strong id="summary-guests">2 Guests</strong>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-gold-outline btn-sm" id="new-booking-btn">Make Another Booking</button>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Contact -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">UIKEY</a>
+        <p>A multisensory journey combining science, nature, and storytelling inside a fine dining framework.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#booking">Bookings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>The Gastronomy Gazette</h4>
+        <p>Subscribe to secure alerts on secret menu openings, vintage cellars, and seasonal bookings.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email" required aria-label="Email address" id="newsletter-email">
+          <button type="submit" class="btn btn-gold btn-icon-only" aria-label="Subscribe" id="newsletter-submit"><i data-lucide="send"></i></button>
+        </form>
+        <div class="newsletter-success" id="newsletter-success-msg">Thank you! You are on the VIP guest list.</div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 Uikey Restaurant. Crafted for premium culinary experiences. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- GSAP Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger for Scroll animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Core Logic JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
